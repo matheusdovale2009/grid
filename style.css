@@ -1,0 +1,74 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+.container{
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-areas:
+    "coredor coredor coredor coredor nada"
+    "banheiro cozinha cozinha garagem garagem"
+    "sala sala entrada garagem garagem"
+    "escada escada entrada garagem garagem"
+    ;
+    padding: 20px;
+    font-size: 40px;
+}
+.item1{
+    grid-area:coredor ;
+    background-color: coral;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.item2{
+    grid-area:nada ;
+    background-color:dodgerblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.item3{
+    grid-area: banheiro;
+    background-color:goldenrod;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.item4{
+    grid-area: cozinha;
+    background-color: cadetblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.item5{
+    grid-area: garagem;
+    background-color: dodgerblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.item6{
+    grid-area:sala ;
+    background-color:blueviolet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.item7{
+    grid-area:entrada ;
+    background-color:burlywood;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.item8{
+    grid-area:escada ;
+    background-color: darkslategray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
